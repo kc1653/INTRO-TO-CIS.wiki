@@ -1,9 +1,13 @@
 # Abstract
 
+In this assignment, I will be discussing graphics processing units (GPUs) when looking at fulfilling specific requirements in terms of price point and quality.
+
 # Introduction
-##      What is the project about
-##      Motivation
-##      Problem Statement
+## What is the project about
+
+
+## Motivation
+## Problem Statement
 # Methodology
 # Results
 # Conclusion
