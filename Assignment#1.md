@@ -23,6 +23,7 @@ I will be comparing Base GPU Clock (MHz), RAM bandwidth (Gb/s), FPS on highest g
 
 GTX 1650 (Nvidia) | 1485 MHz, 128 Gb/s, 42.5 FPS, $184.99 
 
+
 Radeon RX 5700 XT (AMD) | 1605 MHz, 448 Gb/s, 94.2 FPS, $399.99
 
 GTX 1070 Ti (Nvidia) | 1683 MHz, 256 GB/s, 79.9 FPS, $599.99
