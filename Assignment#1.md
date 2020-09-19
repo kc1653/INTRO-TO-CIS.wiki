@@ -13,21 +13,31 @@ I recently bought myself a gaming laptop and while it is not a PC and is less cu
 
 ## Problem Statement
 
-Finding GPUs at a good cost to quality ratio according to specifications.
+Finding GPUs at a good cost to quality ratio according to desired specifications.
 
 # Methodology
 
-I will be comparing Base GPU Clock (MHz), RAM bandwidth (Gb/s), FPS on highest game settings GTA V and price point.
+I will be comparing Base GPU Clock (MHz), RAM bandwidth (Gb/s), FPS on highest game settings and price point.
 
 # Results
 
-MSI Gaming GeForce GTX 1650 | 1485 MHz, 128Gb/s, 53.7 FPS, $184.99 
+GTX 1650 (Nvidia) | 1485 MHz, 128 Gb/s, 42.5 FPS, $184.99 
+
+Radeon RX 5700 XT (AMD) | 1605 MHz, 448 Gb/s, 94.2 FPS, $399.99
+
+GTX 1070 Ti (Nvidia) | 1683 MHz, 256 GB/s, 79.9 FPS, $599.99
 
 # Conclusion
+
+The Radeon RX 5700 XT (AMD) is the best choice out if the 3 listed as it has the highest RAM bandwidth, FPS on highest settings and that's from a lower price point than the one with the nearest of those 2 categories.
+
 # Future Work
+
+In the future I could expand on the list of GPUs and the variables that affect its performance as well as look at other parts of the computer.
+
 # References
 
-Source\Working Files: https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%231/Source/Working%20Files
+Source\Working Files: https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%231/Source
 
 Documentation: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%231/Documentation
 ***
