@@ -37,7 +37,7 @@ In the future I could expand on the list of GPUs and the variables that affect i
 
 # References
 
-Source\Working Files: https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%231/Source
+Source: https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%231/Source
 
 Documentation: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%231/Documentation
 ***
