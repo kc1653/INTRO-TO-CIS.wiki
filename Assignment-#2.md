@@ -25,6 +25,8 @@ I will be defining multi-threading, understanding what operating systems use mul
 
 Multi-threading is when the CPU can execute multiple threads concurrently. A thread is the path that a computer takes to execute a process (or task). Multi-threading would allow multiple instances of input and output simultaneously such as video and audio or typing and talking. 
 
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%20%232/Documentation/Single%20vs.%20Multi.png)
+
 ## Advantages
 
 Resources: Multi-threading allows a process to be running multiple threads using the full capabilities of the system and allow a process to complete efficiently and effectively.
@@ -47,7 +49,7 @@ In the future I will complete the assignment based on what the professor assigns
 
 # References
 
-Source: https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment-%232/Source
+Source: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%20%232/Source
 
-Documentation: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment-%232/Documentation
+Documentation: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%20%232/Documentation
 ***
