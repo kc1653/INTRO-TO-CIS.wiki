@@ -16,8 +16,15 @@ Assigned as Assignment 4 for CIS; instead of summarizing everything, I wanted to
 Introduce and summarize some of the learning outcomes I believe to be most useful to me.
 
 # Methodology
+## Databases
 
+Databases are a collection of data that is stored on said database that is easily accesses, retrieved and used through Database Management System or DBMS.
 
+DBMS systems run off SQL code and they search through specified fields.
+
+Databases store sorted data that can then be processed and outputted as information.
+
+The data is stored in different fields which are characters, records and fields.
 
 # Results
 
