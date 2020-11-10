@@ -26,13 +26,31 @@ Databases store sorted data that can then be processed and outputted as informat
 
 The data is stored in different fields which are characters, records and fields.
 
+### Digital Security Risks
+
+An event or action that could cause a loss or damage to a computers hardware, software, data or information.
+
+Computer crime is an illegal act involving the use of a computer or related device.
+
+It is online or internet based.
+
+Forms of internet crime include malware, botnet, Dos, back door or spoofing.
+
+### Operating Systems
+
+Set of programs that co-ordinate all the activities among computer or mobile device hardware.
+
+The operating system boots at system start and has multiple sleep methods such as sleep, shutdown or restart.
+
+A user interface controls how you input data and instructions.
+
 # Results
 
-
+I look forward to using this concepts in the real world one day.
 
 # Conclusion
 
-
+Database management and security is extremely important.
 
 # Future Work
 
