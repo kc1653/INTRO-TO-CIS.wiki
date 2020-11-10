@@ -26,6 +26,8 @@ Databases store sorted data that can then be processed and outputted as informat
 
 The data is stored in different fields which are characters, records and fields.
 
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%20%234/Documentation/Database.png)
+
 ### Digital Security Risks
 
 An event or action that could cause a loss or damage to a computers hardware, software, data or information.
@@ -36,6 +38,8 @@ It is online or internet based.
 
 Forms of internet crime include malware, botnet, Dos, back door or spoofing.
 
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%20%234/Documentation/Security.png)
+
 ### Operating Systems
 
 Set of programs that co-ordinate all the activities among computer or mobile device hardware.
@@ -43,6 +47,8 @@ Set of programs that co-ordinate all the activities among computer or mobile dev
 The operating system boots at system start and has multiple sleep methods such as sleep, shutdown or restart.
 
 A user interface controls how you input data and instructions.
+
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Assignment%20%234/Documentation/OS.png)
 
 # Results
 
@@ -58,7 +64,9 @@ I will continue to study CIS in my time at Missouri Valley College and continue 
 
 # References
 
+Source: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%20%234/Source
 
+Documentation: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%20%234/Documentation
 
 Assignment #4: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Assignment%20%234
 ***
