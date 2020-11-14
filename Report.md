@@ -26,7 +26,7 @@ This is the final project for CS1101200. In this project, we gonna talk about wh
 We can define Operating System as software that manages computers into doing different tasks. Manage software resources, hardware, and provide common services for computer programs. OS is the most important software on the computer. Without that computer can't run, can't work in the way that we think. To make it more clear. We sometimes hear that is for sale a computer without an Operating System. That hardware doesn't contain for the moment an Operating System because the seller wants to sell only the hardware but without that an Operating System that hardware can't run. The way how it works is this:
 
 # Google Chrome OS
-Chrom Os Logo
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Report/Documentation/chrome-os-70-launcher-1.png)
 
 Chrome OS is a Linux based operating system made and designed by Google. Google is a company that is like Microsoft but has created smart devices, cloud computing, and also is a search engine for the internet and research. Chrome OS is basically a browser for the web that makes the interaction and connection between users, apps, and data stored in the cloud of Chrome OS way easier than others. Chrome OS is an open-source operating system, also based on the Linux operating system itself. It uses 1/16 as much hard drive space as Windows operating systems and is intended for netbooks and/or tablet PCs that access Web-based applications and stored data from servers. The Chrome OS is so quick and fast that boot time is around seven seconds. When talking about Chrome OS and its operating system, there is one kind, but the operating system itself can always upgrade to better. Whenever updated to another operating system, something was fixed from the previous operating system, maybe bugs or boot time, or new features coming out. Advantages for Chrome OS can be listed for pages, but the main advantage for users from Chrome OS is that it is so easy to use and maintain for everyone, no matter age. This advantage is so helpful to everyone around the world, because Chrome OS being so simple to use, it helps when people who struggle with technology and might not understand it as well as others. One clear disadvantage of Chrome OS is it is very redundant if a user owns other devices. It is not a "greater than normal" operating system as far as "cool" selling points are thought about. When an owner of a Chromebook, it is useless if the user already owns a Microsoft-based computer or Mac. Since Mac and Microsoft aren't Chrome OS based and produced, Google's operating system on them may be found difficult or redundant.
 
@@ -36,7 +36,7 @@ Google Chrome Operating System is its own technique, it has so many different ty
 
 
 # Linux CentOS 7
-CentosOS
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Report/Documentation/CentOS.png)
 
 While CentOS 8 has been released, CentOS 7 is still the most common form of CentOS been used on servers as 8 is freshly released and requires major code updates for current systems. In this project, I will be describing what CentOS 7 is, what it can do, and why it is commonly used.
 
@@ -49,7 +49,7 @@ The 5 most common reasons for people using CentOS 7 are as follows: 1) Security-
 release. If it requires fixes, updates, or support past that time; it is still readily available. 3) Managing Packages- Due to the command tool YUM, it keeps the system up to date and modular allowing for adding or removing components from the distro. It can function as many different software systems as possible from servers to hosting to a standard home computer. 4) Tips and Tricks- Due to its vast database of users and its long life span, there are documents and call lines and people that can easily help you with in-depth guides from a lowly level all the way to professional use. And 5) Management panel support- It can host multiple servers due to allowing multiple management panels to run simultaneously.
 
 # Mac OS
-macos
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Report/Documentation/Mac%20OS.jpg)
 
 macOS is an operating system designed and sustained by Apple Inc and is used as the primary operating system for their Mac computers. macOS is categorized as the second in the series of Macintosh operating systems, based on the Unix operating systems. Initially released in 2001 it has grown within the operating system market to be recognized as the second most popular operating system behind Microsoft Windows. The development of macOS dates back to Steve Jobs's departure from Apple in 1985 and his creation of the company NeXT, where he would create the Unix-like operating system called NeXTSTEP. NeXT would eventually be bought by Apple in 1996 and serve as the base kernel for the creation of macOS To date, macOS has gone through over 18 versions as it is known for being commonly updated and revised for improvement, usually once a year. Some of the most recent versions include:
 
@@ -63,7 +63,7 @@ macOS is known for its suite of apps including many apps over Windows such as a 
 The last thing to consider is that devices running macOS are often more expensive than their counterparts. This is due to mac being made to run on the specific hardware Apple produces and the build quality of Apple products being recognized as something they find very important. When being a mac, you are paying for a quality machine that runs an efficient OS. Lastly, mac computers can run Windows in situations needed, but macOS can only be run on Apple computers. This gives the user the ability to choose which operating system they need in certain situations when using a mac.
 
 # Windows 10
-win 10 logo
+![](https://github.com/kc1653/INTRO-TO-CIS/blob/master/Report/Documentation/Windows10.jpg)
 
 Windows 10 introduces a new task view that will clearly show everything you’re working on side by side kind of like Mission Control on Apple OS 10 tasks you will even allow you to have multiple desktops open at once so that you can switch between several different workspaces quickly a huge productivity bonus for notebook users or anyone else who is limited to a single display. Microsoft Windows 10 also offers Cortana, which is like Siri on Apple devices, her purpose is to help the users to find what they are looking for, also voicing your computer, Cortana is now capable of finding what you are interested in even before you say it by digging around your personal details. Windows 10 is a series of operating systems developed by Microsoft and released as part of its Windows NT family of operating systems, released on July 29, 2015. It lets you run several apps and programs simultaneously, each living within its own little window. That separation lets you spread several programs across the screen, sharing bits of information among them. Featuring metro or modern UI style will allow you to change settings and execute commands from the title bar instead of relying only on the charms menu. Also, Microsoft is shifting its focus away from Internet Explorer and will be including an entirely separate browser, in addition to Internet Explorer, Windows 10 called Spartan and features a new design philosophy, better compatibility with modern websites, a new rendering engine, and support for browser extensions. Windows 10 will ship with DirectX 12, which is designed to allow games to communicate more directly with your graphics hardware resulting in better performance and more realistic visuals. Windows users are now getting native support for FLAC lossless audio as well as HEVC a new video codec that supports 8K video. Also, during its release, If you had a PC with Windows 7 or 8.1 you could upgrade to Windows 10 for free for one year, although if you are buying a new grid it would cost you to have access to that operating system, starting at $139,99 for Windows 10 Home, and $199,99 for Windows 10 Pro.
 
@@ -85,12 +85,12 @@ Looking forward to exploring other Operating Systems.
 
 # References
 
-Sources:
+Sources: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Report/Sources
 
-Documentation: 
+Documentation: https://github.com/kc1653/INTRO-TO-CIS/tree/master/Report/Documentation
 
-Github Source:
+Github Source: https://github.com/kc1653/INTRO-TO-CIS/wiki/Report
 
 Youtube Presentation: 
 
-Presentation Slides: 
+Presentation Slides: https://github.com/kc1653/INTRO-TO-CIS/blob/master/Report/Presentation/Presantation%20for%20OS.pptx
